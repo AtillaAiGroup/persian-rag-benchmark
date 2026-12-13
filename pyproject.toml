@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "persian-rag-benchmark"
+version = "0.1.0"
+description = "Persian RAG evaluation benchmark: original QA dataset, BM25 baseline, retrieval/answer/citation/refusal metrics. By AtillAI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+atillai-ragbench = "persian_rag_benchmark.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
