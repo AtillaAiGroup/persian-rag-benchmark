@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="720" viewBox="0 0 1240 720" role="img">
+<title>Persian RAG Benchmark: measured BM25 baseline metrics</title>
+<rect width="1240" height="720" fill="#FBF7EE"/>
+<rect x="0" y="0" width="1240" height="26" fill="#2440A0"/>
+<path d="M20,4 L29,13 L20,22 L11,13 Z" fill="#E8A317"/>
+<path d="M60,4 L69,13 L60,22 L51,13 Z" fill="#0E9594"/>
+<path d="M100,4 L109,13 L100,22 L91,13 Z" fill="#E8A317"/>
+<path d="M140,4 L149,13 L140,22 L131,13 Z" fill="#0E9594"/>
+<path d="M180,4 L189,13 L180,22 L171,13 Z" fill="#E8A317"/>
+<path d="M220,4 L229,13 L220,22 L211,13 Z" fill="#0E9594"/>
+<path d="M260,4 L269,13 L260,22 L251,13 Z" fill="#E8A317"/>
+<path d="M300,4 L309,13 L300,22 L291,13 Z" fill="#0E9594"/>
+<path d="M340,4 L349,13 L340,22 L331,13 Z" fill="#E8A317"/>
+<path d="M380,4 L389,13 L380,22 L371,13 Z" fill="#0E9594"/>
+<path d="M420,4 L429,13 L420,22 L411,13 Z" fill="#E8A317"/>
+<path d="M460,4 L469,13 L460,22 L451,13 Z" fill="#0E9594"/>
+<path d="M500,4 L509,13 L500,22 L491,13 Z" fill="#E8A317"/>
+<path d="M540,4 L549,13 L540,22 L531,13 Z" fill="#0E9594"/>
+<path d="M580,4 L589,13 L580,22 L571,13 Z" fill="#E8A317"/>
+<path d="M620,4 L629,13 L620,22 L611,13 Z" fill="#0E9594"/>
+<path d="M660,4 L669,13 L660,22 L651,13 Z" fill="#E8A317"/>
+<path d="M700,4 L709,13 L700,22 L691,13 Z" fill="#0E9594"/>
+<path d="M740,4 L749,13 L740,22 L731,13 Z" fill="#E8A317"/>
+<path d="M780,4 L789,13 L780,22 L771,13 Z" fill="#0E9594"/>
+<path d="M820,4 L829,13 L820,22 L811,13 Z" fill="#E8A317"/>
+<path d="M860,4 L869,13 L860,22 L851,13 Z" fill="#0E9594"/>
+<path d="M900,4 L909,13 L900,22 L891,13 Z" fill="#E8A317"/>
+<path d="M940,4 L949,13 L940,22 L931,13 Z" fill="#0E9594"/>
+<path d="M980,4 L989,13 L980,22 L971,13 Z" fill="#E8A317"/>
+<path d="M1020,4 L1029,13 L1020,22 L1011,13 Z" fill="#0E9594"/>
+<path d="M1060,4 L1069,13 L1060,22 L1051,13 Z" fill="#E8A317"/>
+<path d="M1100,4 L1109,13 L1100,22 L1091,13 Z" fill="#0E9594"/>
+<path d="M1140,4 L1149,13 L1140,22 L1131,13 Z" fill="#E8A317"/>
+<path d="M1180,4 L1189,13 L1180,22 L1171,13 Z" fill="#0E9594"/>
+<path d="M1220,4 L1229,13 L1220,22 L1211,13 Z" fill="#E8A317"/>
+<rect x="0" y="694" width="1240" height="26" fill="#2440A0"/>
+<path d="M20,698 L29,707 L20,716 L11,707 Z" fill="#E8A317"/>
+<path d="M60,698 L69,707 L60,716 L51,707 Z" fill="#0E9594"/>
+<path d="M100,698 L109,707 L100,716 L91,707 Z" fill="#E8A317"/>
+<path d="M140,698 L149,707 L140,716 L131,707 Z" fill="#0E9594"/>
+<path d="M180,698 L189,707 L180,716 L171,707 Z" fill="#E8A317"/>
+<path d="M220,698 L229,707 L220,716 L211,707 Z" fill="#0E9594"/>
+<path d="M260,698 L269,707 L260,716 L251,707 Z" fill="#E8A317"/>
+<path d="M300,698 L309,707 L300,716 L291,707 Z" fill="#0E9594"/>
+<path d="M340,698 L349,707 L340,716 L331,707 Z" fill="#E8A317"/>
+<path d="M380,698 L389,707 L380,716 L371,707 Z" fill="#0E9594"/>
+<path d="M420,698 L429,707 L420,716 L411,707 Z" fill="#E8A317"/>
+<path d="M460,698 L469,707 L460,716 L451,707 Z" fill="#0E9594"/>
+<path d="M500,698 L509,707 L500,716 L491,707 Z" fill="#E8A317"/>
+<path d="M540,698 L549,707 L540,716 L531,707 Z" fill="#0E9594"/>
+<path d="M580,698 L589,707 L580,716 L571,707 Z" fill="#E8A317"/>
+<path d="M620,698 L629,707 L620,716 L611,707 Z" fill="#0E9594"/>
+<path d="M660,698 L669,707 L660,716 L651,707 Z" fill="#E8A317"/>
+<path d="M700,698 L709,707 L700,716 L691,707 Z" fill="#0E9594"/>
+<path d="M740,698 L749,707 L740,716 L731,707 Z" fill="#E8A317"/>
+<path d="M780,698 L789,707 L780,716 L771,707 Z" fill="#0E9594"/>
+<path d="M820,698 L829,707 L820,716 L811,707 Z" fill="#E8A317"/>
+<path d="M860,698 L869,707 L860,716 L851,707 Z" fill="#0E9594"/>
+<path d="M900,698 L909,707 L900,716 L891,707 Z" fill="#E8A317"/>
+<path d="M940,698 L949,707 L940,716 L931,707 Z" fill="#0E9594"/>
+<path d="M980,698 L989,707 L980,716 L971,707 Z" fill="#E8A317"/>
+<path d="M1020,698 L1029,707 L1020,716 L1011,707 Z" fill="#0E9594"/>
+<path d="M1060,698 L1069,707 L1060,716 L1051,707 Z" fill="#E8A317"/>
+<path d="M1100,698 L1109,707 L1100,716 L1091,707 Z" fill="#0E9594"/>
+<path d="M1140,698 L1149,707 L1140,716 L1131,707 Z" fill="#E8A317"/>
+<path d="M1180,698 L1189,707 L1180,716 L1171,707 Z" fill="#0E9594"/>
+<path d="M1220,698 L1229,707 L1220,716 L1211,707 Z" fill="#E8A317"/>
+<rect x="14" y="40" width="1212" height="640" fill="none" stroke="#0E9594" stroke-width="1.5"/>
+<text x="64" y="104" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#1B2A6B" text-anchor="start">Persian RAG Benchmark — BM25 baseline, measured</text>
+<text x="64" y="140" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="400" fill="#6B7280" text-anchor="start">24 documents · 64 answerable + 10 unanswerable questions · extractive sentence answer · atillai-ragbench run --data data</text>
+<line x1="64" y1="560" x2="1176" y2="560" stroke="#D8D2C0" stroke-width="1"/>
+<text x="56" y="565" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="end">0</text>
+<line x1="64" y1="482" x2="1176" y2="482" stroke="#D8D2C0" stroke-width="1"/>
+<text x="56" y="487.5" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="end">0.25</text>
+<line x1="64" y1="405" x2="1176" y2="405" stroke="#D8D2C0" stroke-width="1"/>
+<text x="56" y="410.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="end">0.5</text>
+<line x1="64" y1="328" x2="1176" y2="328" stroke="#D8D2C0" stroke-width="1"/>
+<text x="56" y="332.5" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="end">0.75</text>
+<line x1="64" y1="250" x2="1176" y2="250" stroke="#D8D2C0" stroke-width="1"/>
+<text x="56" y="255.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="end">1</text>
+<rect x="110" y="250" width="74" height="310" rx="7" fill="#2440A0"/>
+<text x="147" y="238.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#2440A0" text-anchor="middle">1.000</text>
+<text x="147" y="586" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">Recall@1</text>
+<rect x="214" y="250" width="74" height="310" rx="7" fill="#2440A0"/>
+<text x="251" y="238.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#2440A0" text-anchor="middle">1.000</text>
+<text x="251" y="586" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">Recall@5</text>
+<rect x="318" y="250" width="74" height="310" rx="7" fill="#2440A0"/>
+<text x="355" y="238.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#2440A0" text-anchor="middle">1.000</text>
+<text x="355" y="586" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">MRR</text>
+<rect x="422" y="250" width="74" height="310" rx="7" fill="#2440A0"/>
+<text x="459" y="238.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#2440A0" text-anchor="middle">1.000</text>
+<text x="459" y="586" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">nDCG@5</text>
+<rect x="526" y="250" width="74" height="310" rx="7" fill="#2440A0"/>
+<text x="563" y="238.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#2440A0" text-anchor="middle">1.000</text>
+<text x="563" y="586" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">Citation</text>
+<text x="563" y="605" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">acc.</text>
+<text x="355.0" y="200" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#2440A0" text-anchor="middle">RETRIEVAL — saturated on this small corpus</text>
+<line x1="636" y1="196" x2="636" y2="560" stroke="#E8A317" stroke-width="2.5" stroke-dasharray="6 5"/>
+<rect x="686" y="421" width="74" height="139" rx="7" fill="#0E9594"/>
+<text x="723" y="408.593915948343" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#0E9594" text-anchor="middle">0.450</text>
+<text x="723" y="586" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">Answer</text>
+<text x="723" y="605" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">F1</text>
+<rect x="790" y="557" width="74" height="3" rx="7" fill="#0E9594"/>
+<text x="827" y="545" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#0E9594" text-anchor="middle">0.000</text>
+<text x="827" y="586" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">Exact</text>
+<text x="827" y="605" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">match</text>
+<rect x="894" y="269" width="74" height="291" rx="7" fill="#0E9594"/>
+<text x="931" y="257.375" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#0E9594" text-anchor="middle">0.938</text>
+<text x="931" y="586" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">Span</text>
+<text x="931" y="605" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">hit</text>
+<rect x="998" y="312" width="74" height="248" rx="7" fill="#0E9594"/>
+<text x="1035" y="300.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#0E9594" text-anchor="middle">0.800</text>
+<text x="1035" y="586" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">Refusal</text>
+<text x="1035" y="605" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1B2A6B" text-anchor="middle">acc.</text>
+<text x="879.0" y="200" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#0E9594" text-anchor="middle">ANSWER &amp; REFUSAL — where systems actually differ</text>
+<text x="64" y="648" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="600" fill="#C4502B" text-anchor="start">Honest reading: questions share vocabulary with their documents, so lexical retrieval saturates at 1.000 — it does not yet discriminate systems.</text>
+<text x="64" y="676" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#6B7280" text-anchor="start">Exact match is 0.000 because the baseline returns a full sentence, not the short gold phrase. Harder questions are the contribution this benchmark invites.</text>
+</svg>
